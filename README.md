@@ -2,6 +2,8 @@
 
 Landing page de alta conversão da **Clínica Odontológica Younique Sorriso**, em Conselheiro Lafaiete (MG).
 
+Paleta branco com dourado. Hero estático em tela cheia com a foto do fundador, Dr. Lucas Oliveira (`assets/hero-dr-lucas.jpg`).
+
 - Avaliação clínica, clareamento dental, facetas em resina, lentes de contato dental, tratamento de canal, limpeza e prótese
 - Fundador: Dr. Lucas Oliveira
 - WhatsApp: (31) 98463-0603
